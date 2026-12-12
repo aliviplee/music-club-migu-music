@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "name": "MusicClub 咪咕音乐 插件源",
+  "description": "咪咕音乐 签名插件包发布索引",
+  "updated_at": "2026-12-12T10:05:30Z",
+  "items": [
+    {
+      "provider_id": "migu",
+      "display_name": "咪咕音乐",
+      "version": "1.0.0",
+      "publisher_id": "musicclub-validation",
+      "filename": "migu-music-1.0.0.zip",
+      "url": "https://github.com/aliviplee/music-club-migu-music/releases/download/v1.0.0/migu-music-1.0.0.zip",
+      "sha256": "e0b9c315bdae232eb7e538feac7f2dfe43bd95d2a710a911bd97c55d11c19573"
+    }
+  ]
+}
